@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let mensagemTema;
     let mensagemIncentivo = ""; // Inicia a mensagem de incentivo como vazia
 
-    // Utiliza a estrutura SWITCH para selecionar a mensagem apropriada
+    // SWITCH
     switch (opcao) {
         case 1:
             mensagemTema = "<h2>Você escolheu Design de Jogos!</h2><p>Esta é a alma de qualquer jogo, onde as regras, a diversão e a experiência do jogador são criadas.</p>";
@@ -43,5 +43,6 @@ document.addEventListener('DOMContentLoaded', function() {
     // Seleciona a div 'resultado' e insere as mensagens nela
     const divResultado = document.getElementById('resultado');
     divResultado.innerHTML = mensagemTema + mensagemIncentivo;
+
 
 });
